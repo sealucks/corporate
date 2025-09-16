@@ -1,0 +1,41 @@
+Sea-Lucks.jp で使用されているJavaScriptファイル一覧
+
+1. Sentry (エラートラッキング)
+https://browser.sentry-cdn.com/7.120.3/bundle.tracing.es5.min.js
+https://browser.sentry-cdn.com/7.120.3/modulemetadata.es5.min.js
+
+2. Core JavaScript ライブラリ
+https://static.parastorage.com/unpkg/core-js-bundle@3.2.1/minified.js
+https://static.parastorage.com/unpkg/focus-within-polyfill@5.0.9/dist/focus-within-polyfill.js
+
+3. React関連
+https://static.parastorage.com/unpkg/react@18.3.1/umd/react.production.min.js
+https://static.parastorage.com/unpkg/react-dom@18.3.1/umd/react-dom.production.min.js
+
+4. Lodash
+https://static.parastorage.com/unpkg/lodash@4.17.21/lodash.min.js
+
+5. Wix Thunderbolt (メインフレームワーク)
+https://static.parastorage.com/services/wix-thunderbolt/dist/thunderbolt-commons.b9b7accd.bundle.min.js
+https://static.parastorage.com/services/wix-thunderbolt/dist/main.41a51a44.bundle.min.js
+https://static.parastorage.com/services/wix-thunderbolt/dist/main.renderer.f600e767.bundle.min.js
+https://static.parastorage.com/services/wix-thunderbolt/dist/browser-deprecation.bundle.es5.js
+
+6. Wix UI コンポーネント
+https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap.f428f50c.bundle.min.js
+https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[HeaderContainer_DefaultWithFillLayers].443ccfb3.bundle.min.js
+https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[FooterContainer_DefaultWithFillLayers].0a8e50ef.bundle.min.js
+https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_menu.683cef61.bundle.min.js
+https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[SkipToContentButton].077e22c7.bundle.min.js
+https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap-classic.3c8038b2.bundle.min.js
+https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[StripColumnsContainer_Default].ce95a690.bundle.min.js
+https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[ClassicSection].591e118e.bundle.min.js
+https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[StylableButton_Default].7799b7fb.bundle.min.js
+https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[FiveGridLine_SolidLine].d8658921.bundle.min.js
+
+7. タグマネージャー
+https://static.parastorage.com/services/tag-manager-client/1.1028.0/siteTags.bundle.min.js
+
+注意: これらのファイルはWixプラットフォーム固有のものであり、
+独立したWebサイトとして機能させるには大幅な修正が必要です。
+

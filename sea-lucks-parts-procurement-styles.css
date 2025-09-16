@@ -1,0 +1,268 @@
+/* Sea-Lucks.jp parts-procurementページのインラインCSSスタイル */
+
+/* 基本カラーパレット（トップページと共通） */
+:root {
+  --color_11: 255,255,255;
+  --color_12: 50,50,50;
+  --color_13: 204,204,204;
+  --color_14: 26,26,26;
+  --color_15: 64,64,64;
+  --color_16: 178,178,178;
+  --color_17: 255,255,255;
+  --color_18: 26,26,26;
+  --color_19: 50,50,50;
+  --color_20: 204,204,204;
+  --color_21: 64,64,64;
+  --color_22: 178,178,178;
+  --color_23: 255,255,255;
+  --color_24: 26,26,26;
+  --color_25: 50,50,50;
+  --color_26: 204,204,204;
+  --color_27: 64,64,64;
+  --color_28: 178,178,178;
+  --color_29: 255,255,255;
+  --color_30: 26,26,26;
+  --color_31: 50,50,50;
+  --color_32: 204,204,204;
+  --color_33: 64,64,64;
+  --color_34: 178,178,178;
+  --color_35: 255,255,255;
+  --color_36: 26,26,26;
+  --color_37: 50,50,50;
+  --color_38: 204,204,204;
+  --color_39: 64,64,64;
+  --color_40: 178,178,178;
+  --color_41: 255,255,255;
+  --color_42: 26,26,26;
+  --color_43: 50,50,50;
+  --color_44: 204,204,204;
+  --color_45: 64,64,64;
+  --color_46: 178,178,178;
+}
+
+/* フォント設定（共通） */
+.font_0, .font_1, .font_2, .font_3, .font_4, .font_5, .font_6, .font_7, .font_8, .font_9 {
+  font-family: "din-next-w01-light", "din-next-w02-light", "din-next-w10-light", sans-serif;
+}
+
+/* ページ固有のコンポーネントスタイル */
+
+/* ページヒーロー */
+#comp-m0x4bd1q {
+  --bg-overlay-color: rgb(var(--color_11));
+  --bg-gradient: none;
+  min-width: 980px;
+}
+
+#comp-m0x4bd25 {
+  --text-direction: var(--wix-opt-in-direction);
+}
+
+/* メインコンテンツセクション */
+#comp-m1g7ylyz {
+  --fill-layer-image-opacity: 0.3;
+  --bg-overlay-color: rgb(var(--color_43));
+  --bg-gradient: none;
+  min-width: 980px;
+}
+
+/* 問題提起セクション */
+#comp-m1g7ylzi {
+  --text-direction: var(--wix-opt-in-direction);
+}
+
+#comp-m1g8c44b {
+  --height: 582px;
+  --width: 980px;
+}
+
+#comp-m1g8sdxq {
+  --text-direction: var(--wix-opt-in-direction);
+}
+
+/* コンテナとレイアウト */
+#comp-m1g7ylzm2 {
+  --shc-mutated-brightness: 125,126,127;
+}
+
+#comp-m1g7ylzq {
+  --shc-mutated-brightness: 125,126,127;
+}
+
+#comp-m1g7ylzr19 {
+  --shc-mutated-brightness: 125,126,127;
+}
+
+/* テキストコンテンツ */
+#comp-m1g7ylzo8 {
+  --text-direction: var(--wix-opt-in-direction);
+}
+
+#comp-m1g7ylzq15 {
+  --text-direction: var(--wix-opt-in-direction);
+}
+
+#comp-m1g7ylzs13 {
+  --text-direction: var(--wix-opt-in-direction);
+}
+
+/* カラムレイアウト */
+#comp-m1h6tuol {
+  --bg-overlay-color: transparent;
+  --bg-gradient: none;
+  --padding: 0px;
+  --margin: 0px;
+  min-width: 980px;
+  --firstChildMarginTop: -1px;
+  --lastChildMarginBottom: -1px;
+  --direction: ltr;
+}
+
+#comp-m1h6tuwe {
+  --bg-overlay-color: transparent;
+  --bg-gradient: none;
+  width: 100%;
+  --column-width: 980px;
+  --column-flex: 980;
+}
+
+/* サービス説明セクション */
+#comp-m1h6v80s {
+  --text-direction: var(--wix-opt-in-direction);
+}
+
+#comp-m1h70j0g {
+  --text-direction: var(--wix-opt-in-direction);
+}
+
+/* 理由セクション（3つの理由） */
+#comp-m1g8r9mt9 {
+  --bg-overlay-color: transparent;
+  --bg-gradient: none;
+  --padding: 0px;
+  --margin: 0px;
+  min-width: 980px;
+  --firstChildMarginTop: -1px;
+  --lastChildMarginBottom: -1px;
+  --direction: ltr;
+}
+
+#comp-m1g8r9mw {
+  --bg-overlay-color: transparent;
+  --bg-gradient: none;
+  width: 100%;
+  --column-width: 392px;
+  --column-flex: 392;
+}
+
+#comp-m1g8r9mw8 {
+  --bg-overlay-color: transparent;
+  --bg-gradient: none;
+  width: 100%;
+  --column-width: 588px;
+  --column-flex: 588;
+}
+
+/* プロセスセクション（5つのステップ） */
+#comp-m1gatseg {
+  --bg-overlay-color: rgb(255, 255, 255);
+  --bg-gradient: none;
+  --padding: 0px;
+  --margin: 0px;
+  min-width: 980px;
+  --firstChildMarginTop: -1px;
+  --lastChildMarginBottom: -1px;
+  --direction: ltr;
+}
+
+/* ステップアイコンと画像 */
+#comp-m1gatsfh1 {
+  --height: 462px;
+  --width: 63px;
+}
+
+#comp-m1gatsfn19 {
+  --height: 462px;
+  --width: 63px;
+}
+
+#comp-m1gatsfq21 {
+  --height: 462px;
+  --width: 63px;
+}
+
+#comp-m1gatsft16 {
+  --height: 462px;
+  --width: 63px;
+}
+
+/* リピーターコンポーネント */
+#comp-m1rlc9py {
+  --direction: var(--wix-opt-in-direction);
+  --justify-content: space-between;
+  --item-margin: 0px 0px;
+  --margin-top: 0px;
+  --margin-bottom: 0px;
+  --margin-inline-start: 0px;
+  --margin-inline-end: 0px;
+}
+
+/* メディアコンテナ */
+[id^="comp-m1rlc9ql1__"] {
+  --bg-overlay-color: rgb(var(--color_43));
+  --bg-gradient: none;
+  border-width: 0 0 0 0;
+  border-style: solid solid solid solid;
+  border-color: rgba(176, 169, 134, 1) rgba(176, 169, 134, 1) rgba(176, 169, 134, 1) rgba(176, 169, 134, 1);
+  border-radius: 0 0 0 0;
+  overflow: clip;
+  transform: translateZ(0);
+  margin: -0px;
+}
+
+/* 画像マスク */
+[id^="comp-m1rlc9qr2__"] {
+  --height: 160px;
+  --width: 476px;
+  --mask-image: url("data:image/svg+xml,%3Csvg preserveAspectRatio='none' data-bbox='20 20 160 160' viewBox='20 20 160 160' height='200' width='200' xmlns='http://www.w3.org/2000/svg' data-type='shape'%3E%3Cg%3E%3Cpath d='M180 20v160H20V20h160z'/%3E%3C/g%3E%3C/svg%3E%0A");
+  --mask-position: 0% 0%;
+  --mask-size: 100% 100%;
+  --mask-repeat: no-repeat;
+}
+
+/* ベクター画像 */
+[id^="comp-m1rlc9qt__"] {
+  --fill-opacity: 0.78;
+  --stroke-width: 0;
+  --stroke: #010719;
+  --stroke-opacity: 1;
+  --fill: #1B2C61;
+}
+
+/* CTAセクション */
+#comp-m1rld2bq {
+  --fill-layer-image-opacity: 0.3;
+  --bg-overlay-color: rgb(var(--color_43));
+  --bg-gradient: none;
+  min-width: 980px;
+}
+
+#comp-m1rld2c84 {
+  --shc-mutated-brightness: 125,126,127;
+}
+
+#comp-m1rld2ce {
+  --height: 291px;
+  --width: 271px;
+}
+
+/* レスポンシブ設定 */
+@media (max-width: 980px) {
+  .responsive-element {
+    min-width: auto;
+  }
+}
+
+/* 注意: このCSSはWixプラットフォーム固有の変数とクラスを使用しています */
+/* parts-procurementページ固有のレイアウトとコンポーネントスタイルが含まれています */
+

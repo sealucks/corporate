@@ -1,0 +1,160 @@
+/* Sea-Lucks.jp のインラインCSSスタイル */
+
+/* カラーパレット変数 */
+:root {
+  --color_11: 255,255,255;
+  --color_12: 50,50,50;
+  --color_13: 204,204,204;
+  --color_14: 26,26,26;
+  --color_15: 64,64,64;
+  --color_16: 178,178,178;
+  --color_17: 255,255,255;
+  --color_18: 26,26,26;
+  --color_19: 50,50,50;
+  --color_20: 204,204,204;
+  --color_21: 64,64,64;
+  --color_22: 178,178,178;
+  --color_23: 255,255,255;
+  --color_24: 26,26,26;
+  --color_25: 50,50,50;
+  --color_26: 204,204,204;
+  --color_27: 64,64,64;
+  --color_28: 178,178,178;
+  --color_29: 255,255,255;
+  --color_30: 26,26,26;
+  --color_31: 50,50,50;
+  --color_32: 204,204,204;
+  --color_33: 64,64,64;
+  --color_34: 178,178,178;
+  --color_35: 255,255,255;
+  --color_36: 26,26,26;
+  --color_37: 50,50,50;
+  --color_38: 204,204,204;
+  --color_39: 64,64,64;
+  --color_40: 178,178,178;
+  --color_41: 255,255,255;
+  --color_42: 26,26,26;
+  --color_43: 50,50,50;
+  --color_44: 204,204,204;
+  --color_45: 64,64,64;
+  --color_46: 178,178,178;
+}
+
+/* フォント設定 */
+.font_0 {
+  font-family: "din-next-w01-light", "din-next-w02-light", "din-next-w10-light", sans-serif;
+}
+
+.font_1 {
+  font-family: "din-next-w01-light", "din-next-w02-light", "din-next-w10-light", sans-serif;
+}
+
+.font_2 {
+  font-family: "din-next-w01-light", "din-next-w02-light", "din-next-w10-light", sans-serif;
+}
+
+.font_3 {
+  font-family: "din-next-w01-light", "din-next-w02-light", "din-next-w10-light", sans-serif;
+}
+
+.font_4 {
+  font-family: "din-next-w01-light", "din-next-w02-light", "din-next-w10-light", sans-serif;
+}
+
+.font_5 {
+  font-family: "din-next-w01-light", "din-next-w02-light", "din-next-w10-light", sans-serif;
+}
+
+.font_6 {
+  font-family: "din-next-w01-light", "din-next-w02-light", "din-next-w10-light", sans-serif;
+}
+
+.font_7 {
+  font-family: "din-next-w01-light", "din-next-w02-light", "din-next-w10-light", sans-serif;
+}
+
+.font_8 {
+  font-family: "din-next-w01-light", "din-next-w02-light", "din-next-w10-light", sans-serif;
+}
+
+.font_9 {
+  font-family: "din-next-w01-light", "din-next-w02-light", "din-next-w10-light", sans-serif;
+}
+
+/* コンポーネント固有のスタイル */
+#comp-m0nreof9 {
+  --bg-overlay-color: rgb(var(--color_18));
+  --bg-gradient: none;
+  --border-color: rgb(var(--color_18));
+  --border-width: 1px;
+  --border-style: solid;
+  --border-radius: 0px;
+  --box-shadow: none;
+  --text-color: rgb(var(--color_11));
+  --text-direction: var(--wix-opt-in-direction);
+}
+
+#comp-m0nr7wql3 {
+  --text-direction: var(--wix-opt-in-direction);
+}
+
+/* ヘッダーとナビゲーション */
+#SITE_HEADER {
+  --bg-overlay-color: rgb(var(--color_11));
+  --bg-gradient: none;
+  --pinned-layer-in-container: PINNED_LAYER;
+  --above-all-in-container: ABOVE_ALL;
+}
+
+#comp-m0nhska7 {
+  --text-direction: var(--wix-opt-in-direction);
+  --item-margin: 0px 20px;
+  --margin-top: 0px;
+  --margin-bottom: 0px;
+  --margin-inline-start: -20px;
+  --margin-inline-end: -20px;
+}
+
+/* セクションスタイル */
+#comp-lvgp6vyr {
+  --bg-overlay-color: rgb(var(--color_11));
+  --bg-gradient: none;
+  min-width: 980px;
+}
+
+#comp-m0njbj4f {
+  --fill-layer-image-opacity: 0.3;
+  --bg-overlay-color: rgb(var(--color_43));
+  --bg-gradient: none;
+  min-width: 980px;
+}
+
+/* ボタンスタイル */
+#comp-m0wfc7fj {
+  --bg-overlay-color: rgb(var(--color_18));
+  --bg-gradient: none;
+  --border-color: rgb(var(--color_18));
+  --border-width: 1px;
+  --border-style: solid;
+  --border-radius: 0px;
+  --box-shadow: none;
+  --text-color: rgb(var(--color_11));
+  --text-direction: var(--wix-opt-in-direction);
+}
+
+/* 画像とメディア */
+#comp-m0xrsqu1 {
+  --height: 582px;
+  --width: 980px;
+}
+
+/* レスポンシブ設定 */
+@media (max-width: 980px) {
+  .responsive-element {
+    min-width: auto;
+  }
+}
+
+/* 注意: このCSSはWixプラットフォーム固有の変数とクラスを使用しています */
+/* 独立したWebサイトとして使用するには大幅な修正が必要です */
+
